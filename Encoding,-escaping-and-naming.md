@@ -5,3 +5,4 @@ Encodings and escaping are bad stuff
 * [#332](https://github.com/rg3/youtube-dl/issues/332) `UnicodeEncodeError when --extract-audio with title having Chinese`
 * [#337](https://github.com/rg3/youtube-dl/issues/337) `Unhandeld IOError exception in to_stderr()`
 * [#340](https://github.com/rg3/youtube-dl/issues/340) `Incorrect match-title work`
+* [#347](https://github.com/rg3/youtube-dl/issues/347) `Choosing output file name with --extract-audio`
