@@ -1,6 +1,7 @@
 Encodings and escaping are bad stuff
 # Related bugs
 * [#279](https://github.com/rg3/youtube-dl/pull/279) `Fix title sanitation in windows`
+* [#295](https://github.com/rg3/youtube-dl/issues/295) `Provide a --debug flag`
 * [#299](https://github.com/rg3/youtube-dl/issues/299) `UnicodeEncodeError: 'charmap' codec can't encode characters`
 * [#332](https://github.com/rg3/youtube-dl/issues/332) `UnicodeEncodeError when --extract-audio with title having Chinese`
 * [#337](https://github.com/rg3/youtube-dl/issues/337) `Unhandeld IOError exception in to_stderr()`
