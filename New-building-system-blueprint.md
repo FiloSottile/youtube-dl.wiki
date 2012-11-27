@@ -1,6 +1,7 @@
 A new build system for rg3/youtube-dl
 
 # Characteristics and features
+* Central point: how do we want the user to be able to install? (pip, make, download...)
 * Platforms: zipfile, 2to3, exe
 * Building from Makefile or setup.py?
 * What about the other generated files? (README.md, bash completion, man page) How to make them easy to install?
@@ -24,3 +25,4 @@ A new build system for rg3/youtube-dl
 * Remove binary files from repo [#423](https://github.com/rg3/youtube-dl/issues/423)
 * setup.py and packaging [#412](https://github.com/rg3/youtube-dl/issues/412) and [#460](https://github.com/rg3/youtube-dl/issues/460)
 * GPG signing [#479](https://github.com/rg3/youtube-dl/issues/479)
+* Travis hook [#490](https://github.com/rg3/youtube-dl/issues/490)
