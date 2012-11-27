@@ -1,3 +1,4 @@
+
 # Characteristics and features
 
 # Infrastructure
