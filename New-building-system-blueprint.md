@@ -8,6 +8,7 @@ A new build system for rg3/youtube-dl
 * [Periodic builds](http://traviscron.pythonanywhere.com)
 
 # Infrastructure
+* Win: @fraca7 buildbot (Thanks!)
 
 # Transition
 * How to switch from one download location to the new?
