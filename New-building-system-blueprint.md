@@ -45,4 +45,4 @@ A new build system for rg3/youtube-dl
 
 # Comunication
 * [irc://irc.freenode.net/youtube-dl](irc://irc.freenode.net/youtube-dl)
-* A mailing list, a forum, something?
+* Use the issuetracker as mailing list + forum, and irc/pull requests for dev discussions?
