@@ -23,3 +23,4 @@ A new build system for rg3/youtube-dl
 * Remove exe builds - and general discussion [#548](https://github.com/rg3/youtube-dl/issues/548)
 * Remove binary files from repo [#423](https://github.com/rg3/youtube-dl/issues/423)
 * setup.py and packaging [#412](https://github.com/rg3/youtube-dl/issues/412) and [#460](https://github.com/rg3/youtube-dl/issues/460)
+* GPG signing [#479](https://github.com/rg3/youtube-dl/issues/479)
