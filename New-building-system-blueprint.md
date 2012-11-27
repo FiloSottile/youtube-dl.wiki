@@ -20,6 +20,7 @@ A new build system for rg3/youtube-dl
 * [Periodic builds](http://traviscron.pythonanywhere.com)
 * mailing hook for travis.
 * testing the update ? cloning an old version then trying to run it should update it.
+* *modularize, putting the test videos data in a json, and make a metatest, that tests for fields in info_dict and for their encodings (UNICODE) and skips if not _WORKING*
 
 # Infrastructure
 * Win: @fraca7 buildbot (Thanks!)
