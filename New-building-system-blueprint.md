@@ -1,7 +1,7 @@
 A new build system for rg3/youtube-dl
 
 # Characteristics and features
-* Central point: how do we want the user to be able to install? (pip, make, download...) should be easy to guess
+* Central point: how do we want the user to be able to install? (pip, make, download...) should be easy to guess, or accomodate every way
 * Platforms: zipfile, 2to3, exe, linux packaging ?
 * Building from Makefile or setup.py? unified or keep both ?
 * What about the other generated files ? (README.md, bash completion, man page) How to make them easy to install ? How to still provide enough information about the depot ?
@@ -15,8 +15,8 @@ A new build system for rg3/youtube-dl
 # Cleaning
 * Modularity of the IE ? later ? (currently working on something related! @FiloSottile)
 
-## Testing
-* Travis-CI
+# Testing
+* Travis-CI (@rg3)
 * [Periodic builds](http://traviscron.pythonanywhere.com)
 * mailing hook for travis.
 * testing the update ? cloning an old version then trying to run it should update it.
@@ -40,7 +40,7 @@ A new build system for rg3/youtube-dl
 * Update fail when GH in maintainance mode [#399](https://github.com/rg3/youtube-dl/issues/399)
 
 # Where to do it ?
-* pull request to https://github.com/FiloSottile/youtube-dl then a single pull request to the rg3 repository (Yeah! Getting FiloSottile/youtube-dl to 2012.11.27b...)
+* pull request to https://github.com/FiloSottile/youtube-dl then a single pull request to the rg3 repository (Yeah! Getting FiloSottile/youtube-dl to 2012.11.28...)
 
 # Comunication
 * [irc://irc.freenode.net/youtube-dl](irc://irc.freenode.net/youtube-dl)
