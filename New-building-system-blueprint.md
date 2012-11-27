@@ -11,6 +11,9 @@ A new build system for rg3/youtube-dl
 * GPG sign tags and downloads
 * Slightly unrelated: setup.py ready for PyPI (for pip and easy_install)
 
+# Cleaning
+* Modularity of the IE ? later ?
+
 ## Testing
 * Travis-CI
 * [Periodic builds](http://traviscron.pythonanywhere.com)
@@ -34,3 +37,7 @@ A new build system for rg3/youtube-dl
 * GPG signing [#479](https://github.com/rg3/youtube-dl/issues/479)
 * Travis hook [#490](https://github.com/rg3/youtube-dl/issues/490)
 * Update fail when GH in maintainance mode [#399](https://github.com/rg3/youtube-dl/issues/399)
+
+# Where to do it ?
+* pull request to https://github.com/FiloSottile/youtube-d then a single pull request to the rg3 repository ?
+* branch rg3 ?
