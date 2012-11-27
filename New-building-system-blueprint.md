@@ -6,7 +6,8 @@ A new build system for rg3/youtube-dl
 * Building from Makefile or setup.py? unified or keep both ?
 * What about the other generated files ? (README.md, bash completion, man page) How to make them easy to install ? How to still provide enough information about the depot ?
  * IMHO (FiloSottile) we should remove them from the tree and let the user build them from README.md with `make docs` and install with `make install`
-* gcmalloc: maybe just keeping the README to know what the depot is about. Create a minimal readme ?
+ * gcmalloc: maybe just keeping the README to know what the depot is about. Create a minimal readme ?
+ * Yup, I thought about keeping only the README, updated at every interested commit, and generating on demand all the rest. This is also quite git philosophy, not blocking simple merges.
 * GPG sign tags and downloads
 * Slightly unrelated: setup.py ready for PyPI (for pip and easy_install)
 
@@ -28,3 +29,4 @@ A new build system for rg3/youtube-dl
 * setup.py and packaging [#412](https://github.com/rg3/youtube-dl/issues/412) and [#460](https://github.com/rg3/youtube-dl/issues/460)
 * GPG signing [#479](https://github.com/rg3/youtube-dl/issues/479)
 * Travis hook [#490](https://github.com/rg3/youtube-dl/issues/490)
+* Update fail when GH in maintainance mode [#399](https://github.com/rg3/youtube-dl/issues/399)
