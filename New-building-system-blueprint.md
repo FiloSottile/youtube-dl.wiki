@@ -1,7 +1,7 @@
 A new build system for rg3/youtube-dl
 
 # Characteristics and features
-* Central point: how do we want the user to be able to install? (pip, make, download...) distutils can support custom build rules and python power.
+* Central point: how do we want the user to be able to install? (pip, make, download...) should be easy to guess
 * Platforms: zipfile, 2to3, exe, linux packaging ?
 * Building from Makefile or setup.py? unified or keep both ?
 * What about the other generated files ? (README.md, bash completion, man page) How to make them easy to install ? How to still provide enough information about the depot ?
@@ -22,7 +22,8 @@ A new build system for rg3/youtube-dl
 * GH Downloads section (?) using the GH api
 
 # Transition
-* How to switch from one download location to the new?
+* How to switch from one download location to the new ?
+* Do we have the right to upload to the rg3 depot ?
 * what about the old version ? Do we take them from the repository ?
 
 # Related bugs
