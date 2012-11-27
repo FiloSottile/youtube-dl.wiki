@@ -1,8 +1,8 @@
 A new build system for rg3/youtube-dl
 
 # Characteristics and features
-* Central point: how do we want the user to be able to install? (pip, make, download...)
-* Platforms: zipfile, 2to3, exe
+* Central point: how do we want the user to be able to install? (pip, make, download...) distutils can support custom build rules and python power
+* Platforms: zipfile, 2to3, exe, linux packaging ?
 * Building from Makefile or setup.py?
 * What about the other generated files? (README.md, bash completion, man page) How to make them easy to install?
  * IMHO (FiloSottile) we should remove them from the tree and let the user build them from README.md with `make docs` and install with `make install`
