@@ -1,17 +1,19 @@
 A new build system for rg3/youtube-dl
 
 # Characteristics and features
-* Central point: how do we want the user to be able to install? (pip, make, download...) distutils can support custom build rules and python power
+* Central point: how do we want the user to be able to install? (pip, make, download...) distutils can support custom build rules and python power.
 * Platforms: zipfile, 2to3, exe, linux packaging ?
-* Building from Makefile or setup.py?
-* What about the other generated files? (README.md, bash completion, man page) How to make them easy to install?
+* Building from Makefile or setup.py? unified or keep both ?
+* What about the other generated files ? (README.md, bash completion, man page) How to make them easy to install ? How to still provide enough information about the depot ?
  * IMHO (FiloSottile) we should remove them from the tree and let the user build them from README.md with `make docs` and install with `make install`
+* gcmalloc: maybe just keeping the README to know what the depot is about. Create a minimal readme ?
 * GPG sign tags and downloads
 * Slightly unrelated: setup.py ready for PyPI (for pip and easy_install)
 
 ## Testing
 * Travis-CI
 * [Periodic builds](http://traviscron.pythonanywhere.com)
+* mailing hook for travis.
 
 # Infrastructure
 * Win: @fraca7 buildbot (Thanks!)
