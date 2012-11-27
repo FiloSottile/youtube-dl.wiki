@@ -15,6 +15,7 @@ A new build system for rg3/youtube-dl
 * Travis-CI
 * [Periodic builds](http://traviscron.pythonanywhere.com)
 * mailing hook for travis.
+* testing the update ? cloning an old version then trying to run it should update it.
 
 # Infrastructure
 * Win: @fraca7 buildbot (Thanks!)
