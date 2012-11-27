@@ -10,9 +10,10 @@ A new build system for rg3/youtube-dl
  * Yup, I thought about keeping only the README, updated at every interested commit, and generating on demand all the rest. This is also quite git philosophy, not blocking simple merges.
 * GPG sign tags and downloads
 * Slightly unrelated: setup.py ready for PyPI (for pip and easy_install)
+* A real one-shoot release.sh script, with docs update
 
 # Cleaning
-* Modularity of the IE ? later ?
+* Modularity of the IE ? later ? (currently working on something related! @FiloSottile)
 
 ## Testing
 * Travis-CI
@@ -39,8 +40,8 @@ A new build system for rg3/youtube-dl
 * Update fail when GH in maintainance mode [#399](https://github.com/rg3/youtube-dl/issues/399)
 
 # Where to do it ?
-* pull request to https://github.com/FiloSottile/youtube-d then a single pull request to the rg3 repository ?
-* branch rg3 ?
+* pull request to https://github.com/FiloSottile/youtube-dl then a single pull request to the rg3 repository (Yeah! Getting FiloSottile/youtube-dl to 2012.11.27b...)
 
-# Irc channel (irc maybe)
+# Comunication
 * [irc://irc.freenode.net/youtube-dl](irc://irc.freenode.net/youtube-dl)
+* A mailing list, a forum, something?
