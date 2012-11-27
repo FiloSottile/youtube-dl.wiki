@@ -2,7 +2,8 @@ A new build system for rg3/youtube-dl
 
 # Characteristics and features
 * Central point: how do we want the user to be able to install? (pip, make, download...) should be easy to guess, or accomodate every way
-* Platforms: zipfile, 2to3, exe, linux packaging ?
+* Platforms: zipfile, exe, linux packaging, git checkout ?
+* One code base for Python 2 and Python 3
 * Building from Makefile or setup.py? unified or keep both ?
 * What about the other generated files ? (README.md, bash completion, man page) How to make them easy to install ? How to still provide enough information about the depot ?
  * IMHO (FiloSottile) we should remove them from the tree and let the user build them from README.md with `make docs` and install with `make install`
