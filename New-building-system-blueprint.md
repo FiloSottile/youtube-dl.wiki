@@ -15,7 +15,7 @@ A new build system for rg3/youtube-dl
 
 # Infrastructure
 * Win: @fraca7 buildbot (Thanks!)
-* GH Downloads section (?)
+* GH Downloads section (?) using the GH api
 
 # Transition
 * How to switch from one download location to the new?
