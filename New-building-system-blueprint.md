@@ -22,6 +22,7 @@ A new build system for rg3/youtube-dl
 
 # Transition
 * How to switch from one download location to the new?
+* what about the old version ? Do we take them from the repository ?
 
 # Related bugs
 * Remove exe builds - and general discussion [#548](https://github.com/rg3/youtube-dl/issues/548)
