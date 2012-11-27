@@ -41,3 +41,6 @@ A new build system for rg3/youtube-dl
 # Where to do it ?
 * pull request to https://github.com/FiloSottile/youtube-d then a single pull request to the rg3 repository ?
 * branch rg3 ?
+
+# Irc channel (irc maybe)
+* [irc://irc.freenode.net/youtube-dl](irc://irc.freenode.net/youtube-dl)
