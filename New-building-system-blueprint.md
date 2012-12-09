@@ -103,3 +103,15 @@ A new build system for rg3/youtube-dl
 11:14 FiloSottile: I don't get it
 11:15 gcmalloc: if you have python2.7 on your system, you must have a 2.7 binary
 ```
+
+# Windows build
+My (fraca7) first idea was to provide a Buildbot slave but since it would be used only to build the .exe and youtube-dl already uses Travis for CI, this would be a bit overkill IMO. Another approach would be a simple build system on the XP machine, which would triggered by an HTTP get and cache the resulting binary. From the client side this would look like:
+
+```
+# Trigger build and display log (transfer encoding is chunked)
+wget -O - 'http://jeromelaheurte.net:8042/youtube-dl/build?repo=<repo name>&rev=<revision>' || exit 1
+# Get binary (cached)
+wget 'http://jeromelaheurte.net:8042/youtube-dl/download?repo=<repo name>&rev=<revision>'
+```
+
+How is this ?
