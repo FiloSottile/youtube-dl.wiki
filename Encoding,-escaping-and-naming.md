@@ -1,4 +1,5 @@
 Encodings and escaping are bad stuff
+It would be a very good thing to tag those bug with for example an 'encoding' tag.
 # Related bugs
 * [#279](https://github.com/rg3/youtube-dl/pull/279) `Fix title sanitation in windows`
 * [#295](https://github.com/rg3/youtube-dl/issues/295) `Provide a --debug flag`
