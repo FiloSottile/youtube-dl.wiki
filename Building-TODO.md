@@ -1,4 +1,5 @@
 * Old versions table on gh-pages
+* Release notes
 * See @phihag on [#589](https://github.com/rg3/youtube-dl/issues/589)
 
 ***
