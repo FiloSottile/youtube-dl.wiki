@@ -1,3 +1,8 @@
+* Old versions table on gh-pages
+* See @phihag on [#589](https://github.com/rg3/youtube-dl/issues/589)
+
+***
+
 **From IRC**
 
 21:23 FiloSottile: I think now priorities should be:  
