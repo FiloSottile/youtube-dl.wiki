@@ -1,5 +1,5 @@
 * Old versions table on gh-pages
-* Release notes
+* Release notes [#499](https://github.com/rg3/youtube-dl/issues/499)
 * See @phihag on [#589](https://github.com/rg3/youtube-dl/issues/589)
  * One-step Windows building
  * `make build` which builds the whole shebang(incl. Windows) and creates `build/$VERSION/{youtube-dl,youtube-dl.exe,youtube-dl-src-$VERSION.tar.gz}`
