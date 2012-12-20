@@ -63,3 +63,25 @@ _"Please note that method generators are not supported in unittest.TestCase subc
 * upload on PyPi for `pip`
 * `deb` and `rpm` packages
 * docs and faqs
+
+***
+
+**Missing tests**
+```
+YoutubeSearchIE(),
+GoogleSearchIE(),
+        BlipTVUserIE(),
+
+        PhotobucketIE(), # Cambiato tutto, tasto download
+        DepositFilesIE(), # Ma mostrano ancora video? probably _BROKEN
+
+        ComedyCentralIE(), # RTMPDUMP
+        InfoQIE(), # RTMPDUMP
+        MTVIE(), # RTMPDUMP http://www.mtv.com/videos/yellowcard/863419/awakening.jhtml#id=1518072
+
+        ArteTvIE(), # rtmpdump http://videos.arte.tv/fr/videos/360-geo--7115440.html
+
+        GenericIE()
+
+YT rtmpdump
+```
