@@ -1,6 +1,7 @@
 ArteTvIE
 BlipTVUserIE
 CollegeHumorIE
+* This IE is marked as broken, but not test is written to see if it's repaired.
 ComedyCentralIE
 DepositFilesIE
 FacebookIE
