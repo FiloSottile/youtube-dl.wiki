@@ -26,7 +26,7 @@ A new build system for rg3/youtube-dl
 # Infrastructure
 * Win: @fraca7 buildbot (Thanks!)
 * GH Downloads section (?) using the GH api
-* I can provide a wm for youtube-dl at my local hackerspace (http://hackerspaces.org/wiki/FIXME) (@gcmalloc)
+* I can provide a wm for youtube-dl at my local hackerspace (https://wiki.hackerspaces.org/FIXME) (@gcmalloc)
 
 # Transition
 * How to switch from one download location to the new ?
